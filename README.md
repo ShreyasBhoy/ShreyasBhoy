@@ -9,20 +9,21 @@ and building practical technology solutions.
 ## About Me
 
 - Pursuing CSE (AI/ML) at Saraswati College of Engineering.
-- Building full-stack applications and exploring machine learning.
+- Interested in software development and machine learning.
 - Currently developing GymOS, a gym management SaaS platform.
 - Strengthening my programming and computer science fundamentals.
 
-## Technical Skills
+## Technical Skills & Learning
 
 | Category | Technologies |
 | --- | --- |
-| Programming | Python, SQL |
-| Frontend | React, HTML, CSS, Tailwind CSS |
-| Backend | Flask, Supabase |
-| Databases | MySQL, SQLite, PostgreSQL |
-| AI/ML | Pandas, Scikit-learn |
+| Programming (Learning) | Python |
+| Academic Knowledge | SQL, DBMS |
+| Project Exposure | Flask, React, Supabase, SQLite, Scikit-learn |
 | Developer Tools | Git, GitHub, VS Code, PyCharm |
+
+Currently building my technical foundation through hands-on
+practice, academic projects and AI-assisted development.
 
 ## Featured Projects
 
@@ -36,7 +37,7 @@ simplify gym operations and membership management.
 - Multi-tenant architecture
 - Public-facing gym websites
 
-**Tech Stack:** React, Supabase, Tailwind CSS
+**Project Stack:** React, Supabase, Tailwind CSS
 
 **Status:** Under development · Private repository
 
@@ -46,13 +47,13 @@ An academic management application featuring attendance
 tracking, performance analysis and ML-based student risk
 prediction.
 
-**Tech Stack:** Python, Flask, SQLite, Scikit-learn
+**Project Stack:** Python, Flask, SQLite, Scikit-learn
 
 [View Repository](https://github.com/ShreyasBhoy/Attendance-Management-System)
 
 ## Currently Learning
 
-- Python and problem-solving
+- Python programming and problem-solving
 - Machine learning fundamentals
 - Discrete mathematics
 - Core computer science concepts
