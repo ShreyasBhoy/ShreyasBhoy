@@ -1,2 +1,2 @@
-# Shreyas-Bhoy
+# ShreyasBhoy
 Personal developer profile and portfolio
